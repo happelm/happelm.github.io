@@ -39,6 +39,12 @@ Lab instructions for my Microsoft workshops. Pick your course to open its lab gu
     <p>Microsoft Identity and Access Administrator: Microsoft labs plus own labs on authentication, Conditional Access, workload identities and governance.</p>
     <div class="links"><a href="https://happelm.github.io/SC-300/">Lab guide</a><a href="https://github.com/happelm/SC-300">Repository</a></div>
   </div>
+  <div class="card">
+    <h3>sSEC-CloudPKI</h3>
+    <div class="meta">3 days · PKI</div>
+    <p>Smart hybrid PKI with Windows Server and Intune Cloud PKI: two-tier AD CS, certificate lifecycle, hardening, Cloud PKI and certificate-based authentication.</p>
+    <div class="links"><a href="https://happelm.github.io/sSEC-CloudPKI/">Lab guide</a><a href="https://github.com/happelm/sSEC-CloudPKI">Repository</a></div>
+  </div>
 </div>
 
 <h2 class="provider res">Resources</h2>
