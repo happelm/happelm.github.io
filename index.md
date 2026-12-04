@@ -6,7 +6,7 @@ title: Course labs
 
 Lab instructions for my Microsoft workshops. Pick your course to open its lab guide.
 
-<h2 class="provider etc">ETC</h2>
+<h2 class="provider etc">Labs</h2>
 
 <div class="cards etc">
   <div class="card">
