@@ -1,10 +1,10 @@
 ---
-title: Intune course labs
+title: Course labs
 ---
 
-# Intune course labs
+# Course labs
 
-Lab instructions for my Microsoft Intune workshops. Pick your course to open its lab guide.
+Lab instructions for my Microsoft Intune and Microsoft Entra workshops. Pick your course to open its lab guide.
 
 <h2 class="provider etc">ETC</h2>
 
@@ -34,7 +34,7 @@ Lab instructions for my Microsoft Intune workshops. Pick your course to open its
     <div class="links"><a href="https://happelm.github.io/SCMI/">Lab guide</a><a href="https://github.com/happelm/SCMI">Repository</a></div>
   </div>
   <div class="card">
-    <h3>SC-300</h3>
+    <h3>SC-300+</h3>
     <div class="meta">4 days · identity and access</div>
     <p>Microsoft Identity and Access Administrator: Microsoft labs plus own labs on authentication, Conditional Access, workload identities and governance.</p>
     <div class="links"><a href="https://happelm.github.io/SC-300/">Lab guide</a><a href="https://github.com/happelm/SC-300">Repository</a></div>
