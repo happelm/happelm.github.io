@@ -4,7 +4,7 @@ title: Course labs
 
 # Course labs
 
-Lab instructions for my Microsoft Intune and Microsoft Entra workshops. Pick your course to open its lab guide.
+Lab instructions for my Microsoft workshops. Pick your course to open its lab guide.
 
 <h2 class="provider etc">ETC</h2>
 
