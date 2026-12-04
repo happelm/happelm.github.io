@@ -33,6 +33,12 @@ Lab instructions for my Microsoft Intune workshops. Pick your course to open its
     <p>Migrating from Configuration Manager to Microsoft Intune.</p>
     <div class="links"><a href="https://happelm.github.io/SCMI/">Lab guide</a><a href="https://github.com/happelm/SCMI">Repository</a></div>
   </div>
+  <div class="card">
+    <h3>SC-300</h3>
+    <div class="meta">4 days · identity and access</div>
+    <p>Microsoft Identity and Access Administrator: Microsoft labs plus own labs on authentication, Conditional Access, workload identities and governance.</p>
+    <div class="links"><a href="https://happelm.github.io/SC-300/">Lab guide</a><a href="https://github.com/happelm/SC-300">Repository</a></div>
+  </div>
 </div>
 
 <h2 class="provider res">Resources</h2>
