@@ -34,8 +34,8 @@ Lab instructions for my Microsoft workshops. Pick your course to open its lab gu
     <div class="links"><a href="https://happelm.github.io/SCMI/">Lab guide</a><a href="https://github.com/happelm/SCMI">Repository</a></div>
   </div>
   <div class="card">
-    <h3>Windows Autopilot</h3>
-    <div class="meta">2 days · provisioning</div>
+    <h3>Win-AutoP</h3>
+    <div class="meta">2 days · Windows Autopilot</div>
     <p>Provisioning Windows without an image: registration, profiles and ESP, device preparation, existing devices, community tools, lifecycle and troubleshooting.</p>
     <div class="links"><a href="https://happelm.github.io/Win-AutoP/">Lab guide</a><a href="https://github.com/happelm/Win-AutoP">Repository</a></div>
   </div>
