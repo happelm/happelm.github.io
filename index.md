@@ -34,6 +34,12 @@ Lab instructions for my Microsoft workshops. Pick your course to open its lab gu
     <div class="links"><a href="https://happelm.github.io/SCMI/">Lab guide</a><a href="https://github.com/happelm/SCMI">Repository</a></div>
   </div>
   <div class="card">
+    <h3>Windows Autopilot</h3>
+    <div class="meta">2 days · provisioning</div>
+    <p>Provisioning Windows without an image: registration, profiles and ESP, device preparation, existing devices, community tools, lifecycle and troubleshooting.</p>
+    <div class="links"><a href="https://happelm.github.io/Win-AutoP/">Lab guide</a><a href="https://github.com/happelm/Win-AutoP">Repository</a></div>
+  </div>
+  <div class="card">
     <h3>SC-300+</h3>
     <div class="meta">4 days · identity and access</div>
     <p>Microsoft Identity and Access Administrator: Microsoft labs plus own labs on authentication, Conditional Access, workload identities and governance.</p>
@@ -53,7 +59,7 @@ Lab instructions for my Microsoft workshops. Pick your course to open its lab gu
   <div class="card">
     <h3>Intune link collection</h3>
     <div class="meta">for all courses</div>
-    <p>Curated links to Microsoft Learn, blogs and community tools: basics, advanced, troubleshooting, ConfigMgr to Intune.</p>
+    <p>Curated links to Microsoft Learn, blogs and community tools: basics, advanced, troubleshooting, ConfigMgr to Intune, Windows Autopilot.</p>
     <div class="links"><a href="https://github.com/happelm/Intune-Resources">Open the collection</a></div>
   </div>
 </div>
