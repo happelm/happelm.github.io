@@ -63,3 +63,7 @@ Lab instructions for my Microsoft workshops. Pick your course to open its lab gu
     <div class="links"><a href="https://github.com/happelm/Intune-Resources">Open the collection</a></div>
   </div>
 </div>
+
+<h2 class="provider res">About the trainer</h2>
+
+I'm Michael Happel, Microsoft Certified Trainer and independent consultant. Besides teaching, I help companies with Microsoft Intune, Entra ID and Windows: [Intune consulting and training in Austria](https://intunepro.at/) (website in German).
